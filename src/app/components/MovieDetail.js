@@ -47,11 +47,14 @@ export default function MovieDetail({ id }) {
       {!loading && (
         <div className='grid'>
           <div className='col_6  flex justify-center p-10'>
-            <div className='relative w-[500px] h-[500px]'>
+            <div className='relative w-[500px] h-[500px] bg-white'>
               <Image
                 src={`https://image.tmdb.org/t/p/original/${movieDetail.poster_path}`}
-                fill={true}
                 alt={movieDetail.title}
+                fill
+                placeholder='blur'
+                blurDataURL="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNzAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2U1ZTVlNSIvPjwvc3ZnPg=="
+                className="object-cover"
               />
             </div>
           </div>
